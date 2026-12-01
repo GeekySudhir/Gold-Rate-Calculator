@@ -1,24 +1,24 @@
 {
   "latest": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "rates": {
-      "rate_24k": 12620,
-      "rate_22k": 12620,
-      "rate_18k": 12620,
+      "rate_24k": 12430,
+      "rate_22k": 12430,
+      "rate_18k": 12430,
       "rate_silver": 161
     },
     "diff": {
       "rate_24k": {
-        "amount": 0,
-        "percent": 0.0
+        "amount": -190,
+        "percent": -1.51
       },
       "rate_22k": {
-        "amount": 0,
-        "percent": 0.0
+        "amount": -190,
+        "percent": -1.51
       },
       "rate_18k": {
-        "amount": 0,
-        "percent": 0.0
+        "amount": -190,
+        "percent": -1.51
       },
       "rate_silver": {
         "amount": 0,
@@ -466,6 +466,13 @@
       "rate_24k": 12620,
       "rate_22k": 12620,
       "rate_18k": 12620,
+      "rate_silver": 161
+    },
+    {
+      "date": "2026-12-01",
+      "rate_24k": 12430,
+      "rate_22k": 12430,
+      "rate_18k": 12430,
       "rate_silver": 161
     }
   ]
