@@ -1,6 +1,6 @@
 {
   "latest": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "rates": {
       "rate_24k": 12790,
       "rate_22k": 12790,
@@ -9,16 +9,16 @@
     },
     "diff": {
       "rate_24k": {
-        "amount": 70,
-        "percent": 0.55
+        "amount": 0,
+        "percent": 0.0
       },
       "rate_22k": {
-        "amount": 70,
-        "percent": 0.55
+        "amount": 0,
+        "percent": 0.0
       },
       "rate_18k": {
-        "amount": 70,
-        "percent": 0.55
+        "amount": 0,
+        "percent": 0.0
       },
       "rate_silver": {
         "amount": 0,
@@ -540,6 +540,13 @@
     },
     {
       "date": "2026-12-12",
+      "rate_24k": 12790,
+      "rate_22k": 12790,
+      "rate_18k": 12790,
+      "rate_silver": 161
+    },
+    {
+      "date": "2026-12-13",
       "rate_24k": 12790,
       "rate_22k": 12790,
       "rate_18k": 12790,
