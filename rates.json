@@ -1,10 +1,10 @@
 {
   "latest": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "rates": {
-      "rate_24k": 0,
-      "rate_22k": 0,
-      "rate_18k": 0,
+      "rate_24k": 12390,
+      "rate_22k": 12390,
+      "rate_18k": 12390,
       "rate_silver": 161
     },
     "diff": {
@@ -613,6 +613,13 @@
       "rate_24k": 0,
       "rate_22k": 0,
       "rate_18k": 0,
+      "rate_silver": 161
+    },
+    {
+      "date": "2026-12-23",
+      "rate_24k": 12390,
+      "rate_22k": 12390,
+      "rate_18k": 12390,
       "rate_silver": 161
     }
   ]
